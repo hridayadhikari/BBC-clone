@@ -24,7 +24,9 @@
             <div class="main-header">
                 <div class="sidebar-icon">
 
-                    <img src="./Assets/sideicon.png" alt="Sidebar Icon">
+                    <img src="./Assets/sideicon.png" alt="Sidebar Icon" id="sideI">
+                    <ion-icon name="close-outline" id="close"></ion-icon>
+
                 </div>
                 <div class="logo">
                     <img src="./Assets/BBCLogoW.jpg" alt="BBC Logo" height="40px" width="140px">
@@ -37,6 +39,9 @@
             </div>
         </div>
         <nav class="navbar">
+            <span id="search"><input type="text" id="text" placeholder="Search news,topics and more"><ion-icon
+                    name="search-outline" id="icons"></ion-icon></span>
+
             <a href="" class="nav-active">Home</a>
             <a href="" class="nav-category">News</a>
             <a href="" class="nav-category">Sport</a>
@@ -571,6 +576,7 @@
     </div>
 
     <!-- Ion Icons CDN -->
+     <script src="script.js"></script>
     <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
     <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 </body>
